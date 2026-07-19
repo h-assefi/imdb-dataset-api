@@ -1,0 +1,13 @@
+nconst	primaryName	birthYear	deathYear	primaryProfession	knownForTitles
+nm0000138	Leonardo DiCaprio	1974	\N	actor,producer	tt0120338,tt0407887
+nm0000701	Kate Winslet	1975	\N	actress	tt0120338,tt0783233
+nm0000233	Quentin Tarantino	1963	\N	director,writer	tt0110912
+nm0634240	Christopher Nolan	1970	\N	director,writer	tt1375666,tt0816692
+nm0000040	Stanley Kubrick	1928	1999	director,writer	tt0081505
+nm0362766	Cillian Murphy	1976	\N	actor	tt1375666
+nm0000323	John Travolta	1954	\N	actor	tt0110912
+nm0000235	Samuel L. Jackson	1948	\N	actor	tt0110912
+nm0000006	Francis Ford Coppola	1939	\N	director,writer	tt0068646
+nm0000007	James Cameron	1954	\N	director,writer	tt0499549
+nm0000011	Placeholder Director	1940	\N	director	tt0120338
+nm0000012	Placeholder Writer	1940	\N	writer	tt0120338

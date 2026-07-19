@@ -1,0 +1,10 @@
+tconst	titleType	primaryTitle	originalTitle	isAdult	startYear	endYear	runtimeMinutes	genres
+tt1375666	movie	Inception	Inception	0	2010	\N	148	Action,Adventure,Sci-Fi
+tt0110912	movie	Pulp Fiction	Pulp Fiction	0	1994	\N	154	Crime,Drama
+tt0120338	movie	Titanic	Titanic	0	1997	\N	195	Drama,Romance
+tt0783233	movie	Revolutionary Road	Revolutionary Road	0	2008	\N	119	Drama,Romance
+tt0081505	movie	The Shining	The Shining	0	1980	\N	146	Drama,Horror
+tt0133093	movie	The Matrix	The Matrix	0	1999	\N	136	Action,Sci-Fi
+tt0068646	movie	The Godfather	The Godfather	0	1972	\N	175	Crime,Drama
+tt0816692	movie	Interstellar	Interstellar	0	2014	\N	169	Adventure,Drama,Sci-Fi
+tt0499549	movie	Avatar	Avatar	0	2009	\N	162	Action,Adventure,Sci-Fi

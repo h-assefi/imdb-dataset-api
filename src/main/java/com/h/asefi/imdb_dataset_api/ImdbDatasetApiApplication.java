@@ -6,8 +6,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 @SpringBootApplication
 public class ImdbDatasetApiApplication {
 
-	public static void main(String[] args) {
-		SpringApplication.run(ImdbDatasetApiApplication.class, args);
-	}
-
+    public static void main(String[] args) {
+        SpringApplication.run(ImdbDatasetApiApplication.class, args);
+    }
 }

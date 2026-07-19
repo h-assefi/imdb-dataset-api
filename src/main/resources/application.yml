@@ -1,0 +1,28 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: imdb-dataset-api
+  datasource:
+    url: jdbc:h2:file:./data/imdb;DB_CLOSE_ON_EXIT=FALSE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: ""
+    hikari:
+      maximum-pool-size: 10
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:schema.sql
+  jpa:
+    open-in-view: false
+
+imdb:
+  import:
+    batch-size: 5000
+    sample-directory: classpath:sample-data
+
+logging:
+  level:
+    com.assignment.imdb: INFO
